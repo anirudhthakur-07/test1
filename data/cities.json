@@ -1,0 +1,13 @@
+{
+  "name": "india_8_cities",
+  "cities": [
+    { "name": "Delhi", "x": 28.61, "y": 77.21 },
+    { "name": "Jaipur", "x": 26.91, "y": 75.79 },
+    { "name": "Mumbai", "x": 19.08, "y": 72.88 },
+    { "name": "Pune", "x": 18.52, "y": 73.86 },
+    { "name": "Bengaluru", "x": 12.97, "y": 77.59 },
+    { "name": "Chennai", "x": 13.08, "y": 80.27 },
+    { "name": "Hyderabad", "x": 17.39, "y": 78.49 },
+    { "name": "Kolkata", "x": 22.57, "y": 88.36 }
+  ]
+}
